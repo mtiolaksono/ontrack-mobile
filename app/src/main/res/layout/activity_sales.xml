@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:background="#FFF">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2196F3"
+        app:title="SALES"
+        app:titleTextColor="@android:color/white"
+        app:titleCentered="true"
+        app:titleTextAppearance="@style/ToolbarTitleText"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@android:color/white"/>
+    <!-- Search -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.FilledBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:startIconDrawable="@drawable/ic_search"
+            app:startIconTint="@color/black"
+            app:boxBackgroundColor="@android:color/white"
+            app:boxStrokeColor="@color/black"
+            app:boxStrokeWidth="1dp"
+            android:hint="Cari Product">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="36dp"
+                android:textColor="@color/black"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Header lokasi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
+        android:gravity="center">   <!-- bikin child center -->
+
+        <TextView
+            android:id="@+id/tvTransaksiDi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TRANSAKSI DI"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#222"
+            android:gravity="center" />   <!-- teks rata tengah -->
+
+        <TextView
+            android:id="@+id/tvOutletName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="wr.mama upi"
+            android:textSize="18sp"
+            android:textColor="#444"
+            android:paddingTop="2dp"
+            android:gravity="center" />   <!-- teks rata tengah -->
+    </LinearLayout>
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginTop="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvItems"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingVertical="4dp"
+        android:clipToPadding="false"
+        tools:listitem="@layout/item_sales"
+        tools:itemCount="4"/>
+
+</LinearLayout>

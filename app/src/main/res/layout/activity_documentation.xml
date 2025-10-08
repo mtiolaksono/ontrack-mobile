@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:background="@android:color/white">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2196F3"
+        app:title="DOCUMENTATION"
+        app:titleTextColor="@android:color/white"
+        app:titleCentered="true"
+        app:titleTextAppearance="@style/ToolbarTitleText"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@android:color/white"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header judul -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AKTIVITAS DOCUMENTATION DI"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#111111"
+                android:gravity="center"
+                android:paddingTop="8dp"
+                android:paddingBottom="2dp" />
+
+            <TextView
+                android:id="@+id/tvOutlet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="wr.mama upi"
+                android:textSize="22sp"
+                android:textColor="#444444"
+                android:gravity="center"
+                android:paddingBottom="25dp" />
+
+            <!-- Label dropdown -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PILIH TIPE DOKUMENTASI"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:paddingBottom="6dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="8dp"
+                app:strokeColor="#DDDDDD"
+                app:strokeWidth="1dp"
+                app:cardElevation="2dp"
+                android:background="@android:color/white">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="12dp">
+
+                    <Spinner
+                        android:id="@+id/spinnerDokumentasi"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:spinnerMode="dropdown"
+                        android:paddingEnd="32dp"
+                        android:textAlignment="textStart" />
+
+                    <!-- Icon segitiga di kanan -->
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_arrow_drop_down"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        app:tint="#444" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ====== FOTO 1 ====== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FOTO 1"
+                android:textStyle="bold"
+                android:textColor="#555555"
+                android:paddingTop="18dp"
+                android:paddingBottom="6dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardCornerRadius="12dp"
+                app:cardUseCompatPadding="true"
+                app:strokeColor="#E0E0E0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical">
+
+                    <FrameLayout
+                        android:layout_width="96dp"
+                        android:layout_height="96dp">
+
+                        <ImageView
+                            android:id="@+id/imgFoto1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/ic_camera"
+                            android:background="@drawable/bg_img_placeholder" />
+                    </FrameLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        app:boxBackgroundColor="@android:color/white"
+                        app:boxStrokeColor="#2196F3"
+                        app:boxStrokeWidth="1dp"
+                        app:boxStrokeWidthFocused="2dp"
+                        app:hintTextColor="#616161"
+                        app:endIconTint="#2196F3">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etKeterangan1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="KETERANGAN..."
+                            android:textColor="@color/black"
+                            android:textColorHint="#9E9E9E"
+                            android:theme="@style/BlueCursorTheme"
+                            android:maxLines="3" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ====== FOTO 2 ====== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FOTO 2"
+                android:textStyle="bold"
+                android:textColor="#555555"
+                android:paddingTop="18dp"
+                android:paddingBottom="6dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardCornerRadius="12dp"
+                app:cardUseCompatPadding="true"
+                app:strokeColor="#E0E0E0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical">
+
+                    <FrameLayout
+                        android:layout_width="96dp"
+                        android:layout_height="96dp">
+
+                        <ImageView
+                            android:id="@+id/imgFoto2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/ic_camera"
+                            android:background="@drawable/bg_img_placeholder" />
+                    </FrameLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        app:boxBackgroundColor="@android:color/white"
+                        app:boxStrokeColor="#2196F3"
+                        app:boxStrokeWidth="1dp"
+                        app:boxStrokeWidthFocused="2dp"
+                        app:hintTextColor="#616161"
+                        app:endIconTint="#2196F3">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etKeterangan2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="KETERANGAN..."
+                            android:textColor="@color/black"
+                            android:textColorHint="#9E9E9E"
+                            android:theme="@style/BlueCursorTheme"
+                            android:maxLines="3" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSubmit"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="SUBMIT"
+        android:textStyle="bold"
+        app:icon="@drawable/ic_cloud_upload"
+        app:iconGravity="textStart"
+        app:iconSize="24dp"
+        app:iconTint="@android:color/white"
+        app:cornerRadius="22dp"
+        android:backgroundTint="#2196F3"
+        android:textColor="@android:color/white"
+        app:elevation="5dp"
+        android:layout_margin="16dp"/>
+</LinearLayout>

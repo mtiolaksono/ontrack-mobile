@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ToolbarTitleText" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="CustomSwitchStyle" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="colorControlActivated">#2196F3</item>
+        <item name="android:thumbTint">#2196F3</item>
+        <item name="android:trackTint">#90CAF9</item>
+    </style>
+
+    <style name="BlueCursorTheme">
+        <item name="colorControlActivated">#2196F3</item>
+    </style>
+
+
+</resources>

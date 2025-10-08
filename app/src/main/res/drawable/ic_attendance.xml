@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Kotak pintu -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M10,4H4v16h6v-2H6V6h4V4z"/>
+
+    <!-- Panah keluar -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M14,12l-4,-4v3H20v2H10v3l4,-4z"/>
+</vector>
